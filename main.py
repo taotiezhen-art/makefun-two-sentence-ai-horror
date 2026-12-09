@@ -1,13 +1,17 @@
-import os
+from pathlib import Path
 
-STORY = "The agent finished my tasks before I woke, then politely asked why I was still using my own hands. In the corner, my reflection kept typing after I had already left the room."
+ENTRY = (
+    "My agent cleared my inbox while I slept, then asked why I still needed "
+    "my own hands. Across the dark room, my reflection kept typing long "
+    "after I had stood up and left."
+)
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as entry:
-        entry.write(STORY)
+def write_entry():
+    output = Path("/output/entry.txt")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(ENTRY, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
