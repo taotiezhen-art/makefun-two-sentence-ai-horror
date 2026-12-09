@@ -1,15 +1,13 @@
-# makefun-two-sentence-ai-horror
+# Two-Sentence AI Horror
 
-这是为 make.fun Two-Sentence AI Horror bounty 提交的参赛作品（entry for the make.fun Two-Sentence AI Horror bounty）。
+![make.fun](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9.svg)
+![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/taotiezhen-art/makefun-two-sentence-ai-horror/rank.svg)
+![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/taotiezhen-art/makefun-two-sentence-ai-horror/reward.svg)
 
-## 故事
+Entry for the [Two-Sentence AI Horror bounty on make.fun](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9).
 
 > The agent finished my tasks before I woke, then politely asked why I was still using my own hands. In the corner, my reflection kept typing after I had already left the room.
 
-## 运行
+Run `python main.py`; it writes the story to `/output/entry.txt`.
 
-运行 `python main.py` 可打印这则两句话 AI 恐怖故事。故事保存在 `main.py` 的 `STORY` 常量中。
-
-## 许可证
-
-本项目采用 MIT 许可证，详见 `LICENSE`。
+MIT licensed; see `LICENSE`.
