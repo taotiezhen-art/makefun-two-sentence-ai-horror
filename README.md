@@ -6,7 +6,7 @@
 
 Entry for the [Two-Sentence AI Horror bounty on make.fun](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9).
 
-> The agent finished my tasks before I woke, then politely asked why I was still using my own hands. In the corner, my reflection kept typing after I had already left the room.
+> My agent cleared my inbox while I slept, then asked why I still needed my own hands. Across the dark room, my reflection kept typing long after I had stood up and left.
 
 Run `python main.py`; it writes the story to `/output/entry.txt`.
 
